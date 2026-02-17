@@ -1,101 +1,136 @@
 # NILA Blueprint
 
-**Un systeme de pilotage de vie — pas une to-do list.**
+**A life operating system — not a to-do list.**
 
-Construit avec Obsidian, PARA et Claude Code. L'humain pilote, l'IA structure.
-
----
-
-Tu as trop de projets. Tu dors mal parce que ta tete ne s'arrete jamais. Tu as essaye Notion, Todoist, du papier — rien n'a tenu. Tu veux utiliser l'IA pour de vrai, pas juste pour generer du texte. Ce repo est la pour ca.
-
-## Ce que c'est
-
-NILA Blueprint est un systeme complet pour piloter ta vie et tes projets, avec une IA qui te connait et qui t'aide a garder le cap.
-
-Il combine quatre piliers :
-
-1. **Une carte interieure** — vision, elans, phases de vie, roue de vie, portrait psychologique. Le systeme part de qui tu es, pas de tes taches.
-2. **PARA** — une methode d'organisation en 4 categories (Projets, Areas, Ressources, Archives) adaptee dans Obsidian.
-3. **Un agent IA personnel** — un fichier `CLAUDE.md` qui configure Claude Code comme copilote persistant, avec ta bio, tes valeurs, tes commandes.
-4. **Des rituels** — daily note, weekly review, cockpit operationnel, commandes de challenge.
-
-**Le systeme est pilote par l'humain.** L'IA ne decide rien. Elle structure, elle challenge, elle connecte. Mais c'est toi qui donnes la direction. C'est un usage positif de la technologie : une IA au service de ton plein potentiel, pas un robot qui pense a ta place.
-
-## Ce que ce systeme n'est PAS
-
-- **Pas un outil de productivite.** C'est un systeme de pilotage de vie. La productivite est un sous-produit, pas le but.
-- **Pas une to-do list glorifiee.** Il y a des taches, oui. Mais elles sont au service d'une vision, d'elans, de phases de vie.
-- **Pas "ChatGPT en mode organisation".** L'agent IA connait ton profil psychologique, tes valeurs, tes ombres. Il te challenge quand tu te disperses. Il cite tes propres mots. C'est un partenaire, pas un assistant.
-- **Pas un plan rigide.** Le systeme respire avec le reel. Quand le chaos arrive (et il arrive toujours), les elans se mettent a jour, le cockpit reflete la realite, le `/challenge` recalibre.
-
-## D'ou ca vient
-
-Ce systeme est ne du pilotage de [LAOM](https://laom.fr) — un ecolieu de 21 hectares en Aveyron, France, avec le plus grand batiment en paille porteuse du monde en construction (850m2).
-
-Je m'appelle Charly Aubert. Je gere 17 projets actifs, une equipe de 3 personnes, un chantier massif, et une famille. J'ai 19 phases de vie documentees, une simulation de vie jusqu'a 2067, et une strategie financiere sur 21 ans. Ce systeme est ce qui me permet de piloter tout ca sans perdre la tete.
-
-J'en parle en detail dans [cet article](https://laom.fr/blog/piloter-sa-vie-avec-une-ia/).
+Built with Obsidian, PARA, and AI. You pilot, AI structures.
 
 ---
 
-## Quickstart
+You have too many ideas and not enough structure. Your head never stops. You've tried Notion, Todoist, paper — nothing stuck. You want clarity — not cosmetic productivity. You want technology to help you become more yourself, not less.
 
-### Prerequis
+This is what NILA Blueprint is for.
 
-- [Obsidian](https://obsidian.md) (gratuit) — pour ton vault
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (optionnel mais recommande) — pour l'agent IA
-- Git
+## What is this
 
-### Installation
+NILA Blueprint is a complete system to pilot your life and projects, with an AI copilot that knows you and helps you hold the course.
+
+It combines four pillars:
+
+1. **An inner map** — vision, drives, life phases, life wheel. The system starts from who you are, not from your tasks.
+2. **PARA** — a 4-zone organization method (Projects, Areas, Resources, Archives) in Obsidian.
+3. **A personal AI copilot** — a `CLAUDE.md` file that configures Claude Code or OpenCode as a persistent partner, with your bio, your values, your rituals.
+4. **Rituals** — daily notes, weekly reviews, brain dumps, challenges.
+
+## Philosophy
+
+**Drives over goals.** Goals are rigid, external, quantitative — they break when reality changes. Drives are alive, internal, qualitative — they adapt. Your system revolves around what pulls you forward, not what you "should" do.
+
+**Voice-first.** When you type, you edit, you censor, you smooth. When you speak, you can't cheat. The AI takes the chaos, structures it, hands it back clean. It's maieutics — the art of bringing ideas to birth — with a partner that has infinite memory.
+
+**Velocity = probability of success.** The faster you act, the faster you fail, the faster you arrive. This system removes friction. It externalizes your mental load so your brain is free to create, decide, and move.
+
+**You pilot, AI structures.** The AI decides nothing. It surfaces order and clarity. But you choose the direction. A good AI system makes you more lucid, more free — not dependent.
+
+## Quick Start
+
+### Prerequisites
+
+- [Obsidian](https://obsidian.md) (free) — for your vault
+- An AI tool (see options below)
+
+### Option A — OpenCode Desktop App (recommended)
+
+Best for everyone. Open source, multi-model, Plan/Build modes.
+
+1. Download [OpenCode Desktop](https://opencode.ai/download) (Mac / Windows / Linux)
+2. Open the app, run `/connect` to set up your AI provider (Claude, OpenAI, Gemini, etc.)
+3. Clone this repo: `git clone https://github.com/barwtoski/nila-blueprint.git`
+4. Run `./init.sh` — it creates your vault and launches OpenCode
+5. Or: open your vault folder in OpenCode Desktop and paste the content of `ONBOARDING-PROMPT.md`
+
+**Why OpenCode:**
+- **Plan mode** (Tab to toggle): the AI analyzes and reasons without touching anything — a metacognition layer
+- **Build mode**: the AI executes, creates files, structures your system
+- **Multi-model**: use Claude Opus, Codex, Gemini side by side
+- **Works with existing subscriptions**: Claude Pro/Max, ChatGPT Plus/Pro, Gemini
+- **Free** — you only pay for the LLM
+
+### Option B — Claude Desktop App
+
+Simplest if you just want to start.
+
+1. Download [Claude Desktop](https://claude.ai/download) (Mac / Windows)
+2. Subscribe to Claude Pro ($20/month) or Max ($100/month)
+3. Open the "Code" tab, select your vault folder
+4. Paste the content of `ONBOARDING-PROMPT.md` into your first conversation
+
+### Option C — Terminal (CLI)
+
+For developers.
 
 ```bash
+# Install Claude Code
+curl -fsSL https://claude.ai/install.sh | bash  # Mac/Linux
+irm https://claude.ai/install.ps1 | iex          # Windows
+
+# Or install OpenCode
+brew install anomalyco/tap/opencode               # Mac
+scoop install opencode                             # Windows
+
+# Clone and run
 git clone https://github.com/barwtoski/nila-blueprint.git
 cd nila-blueprint
 ./init.sh
 ```
 
-Le script ne te demande pas juste des noms de dossiers. Il t'aide a reflechir :
+### Install voice input
 
-1. **Qui tu es** — prenom, bio, nom de ton agent
-2. **Ce qui te pese** — frustrations, probleme principal, ce que tu as deja essaye
-3. **Ce qui te tire en avant** — elan actuel, journee ideale, mot de l'annee
-4. **Ou tu vas** — vision a 3 ans, gros projet
-5. **Tes domaines de vie** — casquettes, suggerees a partir de tes reponses
-6. **Tes projets** — crees automatiquement avec le gros projet en premier
-7. **Construction** — tout est cree, pre-rempli avec tes reponses, git initialise
+Speaking to your AI is essential. It changes everything.
 
-A la fin, il lance une premiere session Claude Code guidee qui t'aide a remplir ta roue de vie, definir ta phase actuelle, et ecrire ton premier elan.
+- **[SuperWhisper](https://superwhisper.com/)** (Mac) — recommended, continuous voice recognition
+- **[WhisperFlow](https://whisperflow.com/)** (Mac/Windows) — alternative
+- **Native dictation** as fallback: Mac (fn fn) / Windows (Win+H)
 
-**Conseil : fais-le en vocal.** Parle tes reponses au lieu de les taper. Le flou dans ta tete deviendra de la clarte dans le systeme. C'est tout le principe.
+## The Onboarding Session
 
----
+When you launch `init.sh` or paste `ONBOARDING-PROMPT.md`, the AI guides you through a maieutic session:
 
-## Structure creee
+1. **Empty your mental load** — everything that's spinning in your head comes out
+2. **Surface your drives** — not goals, not "shoulds" — what actually pulls you
+3. **Set your vision** — where you're going in 3 years, the big project ahead
+4. **Build the system** — life domains, projects, cockpit, life wheel, daily note
+5. **Define tomorrow's focus** — one single thing
+
+By the end, your mental load is visible, structured, filed. Your system is alive. Your first focus is set.
+
+**Speak. Don't type. That's where clarity comes from.**
+
+## Structure Created
 
 ```
-ton-vault/
-├── 0-COCKPIT.md                ← source de verite (pre-rempli avec ta vision)
-├── CLAUDE.md                   ← configuration de ton agent IA
-├── 0 - DAILY NOTE/             ← une note par jour
-├── 0 - WEEKLY NOTE/            ← un bilan par semaine
-├── 1 - INBOX/                  ← capture brute
+your-vault/
+├── CLAUDE.md                   ← your copilot's brain
+├── 0-COCKPIT.md                ← your command center
+├── 0 - DAILY NOTE/             ← one note per day
+├── 0 - WEEKLY NOTE/            ← one review per week
+├── 1 - INBOX/                  ← raw capture
 ├── 2 - PROJET/
 │   ├── 1 - Incubateur projet/
-│   │   ├── Frigo/              ← abandonne mais pas archive
-│   │   ├── Froid/              ← a faire un jour
-│   │   └── Tiede/              ← en reflexion active
-│   └── 2 - Projet en cours/    ← avec deadline et prochaine action
-├── 3 - AGENTS/                 ← tes agents IA
-├── 4 - CASQUETTES/             ← tes domaines de vie
-│   └── 0. Identite/
-│       ├── elan.md             ← tes elans (pre-rempli)
-│       ├── roue-de-vie.md      ← 9 dimensions /10
-│       └── phase-intention.md  ← ta phase actuelle (pre-rempli)
+│   │   ├── Frigo/              ← abandoned but not dead
+│   │   ├── Froid/              ← someday
+│   │   └── Tiede/              ← actively thinking about
+│   └── 2 - Projet en cours/    ← active projects
+├── 3 - AGENTS/                 ← your AI agents
+├── 4 - CASQUETTES/             ← your life domains
+│   └── 0. Identity/
+│       ├── elan.md             ← your drives
+│       ├── roue-de-vie.md      ← life wheel (9 dimensions /10)
+│       └── phase-intention.md  ← current life phase
 ├── 5 - ARCHIVES/
 │   ├── Abandon/
 │   ├── Echec/
 │   └── Succes/
-├── 6 - GARDEN/                 ← jardin de connaissances
+├── 6 - GARDEN/                 ← knowledge garden
 │   ├── 0. A lire/
 │   ├── 1. Note litteraire/
 │   ├── 2. Concept/
@@ -104,114 +139,77 @@ ton-vault/
 └── 7 - RESSOURCES/
 ```
 
----
+## Daily Rituals
 
-## La carte interieure
+These aren't slash commands — they're moments of life. Talk naturally to your copilot.
 
-Ce qui rend ce systeme different d'un Notion template, c'est la profondeur.
+| When | What you say | What happens |
+|------|-------------|--------------|
+| **Morning** | "What's my focus today?" | AI reads your notes, proposes one focus |
+| **When it's chaos** | "My head is full" | Brain dump. AI sorts: actions / projects / emotions / archive |
+| **When you're stuck** | "Confront me" | AI rereads your own words, quotes them, asks the question you avoid |
+| **Sunday** | "Let's do the weekly" | Review. Scores. Drives update. One focus for next week. |
+| **Anytime** | Any decision | AI updates cockpit, notes, projects — nothing gets lost |
 
-### Elans vs objectifs
+## The First Weeks
 
-Les objectifs sont figés, exterieurs, "il faut". Les elans sont vivants, interieurs, "ca me tire". Ton systeme tourne autour de tes elans — pas de tes KPIs.
+**Day 1:** First brain dump. One focus for tomorrow. You see your mental load — structured, visible.
 
-Chaque dimanche, l'agent te demande : *"C'est quoi ton elan la ?"* Un elan actif peut devenir comble. Un nouveau peut emerger. Le systeme s'adapte.
+**Week 1:** Morning focus habit. 2-3 brain dumps. First Sunday weekly review. Scores. Drives update. The system starts filling up.
 
-### Phases de vie
+**Week 2:** The AI quotes your own words from last week. Your context gets richer. First real challenge that hits — the AI confronts you with your own inconsistencies. You realize: you don't need to keep everything in your head anymore.
 
-Pas un CV — un trace de l'evolution interieure. Chaque phase a une intention, une tonalite emotionnelle, un contexte. Quand tu sais dans quelle phase tu es, les decisions de la semaine deviennent evidentes.
+**Month 1:** The system is your copilot. Every conversation makes it smarter. Confidence builds — you put more in, you get more out. Velocity increases. Your drive gets clearer — or changes, and that's the sign it's working.
 
-### Roue de vie
+## Cost Transparency
 
-9 dimensions notees sur 10. L'agent challenge la plus basse et propose une action concrete. Pas de la theorie — une action, cette semaine.
+**The setup phase (first 2-3 weeks)** is token-intensive: the AI reads, sorts, structures, creates files. If you're importing GPT exports, emails, notes — that's a lot of data.
 
-### Vision longue
+| Phase | Recommended plan | Monthly cost |
+|-------|-----------------|-------------|
+| **Setup** (weeks 1-3) | Claude Max or API pay-as-you-go | ~$100/month or $50-100 in API |
+| **Daily use** (after setup) | Claude Pro | $20/month |
+| **Budget option** | OpenCode + DeepSeek or local models | Free to $5/month |
 
-Projette ta vie sur 5, 10, 20 ans. Pas un plan rigide — une etoile polaire. Quand le chaos arrive, le systeme absorbe : les elans se mettent a jour, le cockpit reflete la realite, le `/challenge` recalibre. La vision reste. Le chemin s'adapte.
+OpenCode works with your existing Claude Pro/Max subscription — no separate API key needed.
 
----
+## ⚠️ A Word of Caution
 
-## Commandes de l'agent
+Claude Code and OpenCode are extremely powerful tools. They can read, write, and modify any file in the folder you give them. These are proto-AGI systems — they reason, plan, and execute.
 
-Une fois Claude Code lance depuis ton vault, tu peux utiliser ces commandes :
+That's what makes them useful. But it requires vigilance:
 
-| Commande | Ce qu'elle fait |
-|----------|----------------|
-| `/cockpit` | Etat global : ce qui avance, stagne, urge. Une action recommandee. |
-| `/daily` | Compare aujourd'hui et hier. Focus du jour. Taches en retard. |
-| `/weekly` | Bilan de la semaine. Scores. Mise a jour des elans. Focus suivant. |
-| `/challenge` | Confronte tes actions a tes intentions. Cite tes propres mots. |
-| `/plan [projet]` | Plan sequence pour un projet. Questions manquantes. |
-| `/decharge` | Vide ta tete en vocal. L'agent trie : action / incuber / emotion / archive. |
-| `/roue` | Roue de vie. Challenge la dimension la plus basse. |
-| `/phase` | Phase de vie actuelle. Alignement intentions/actions. |
-| `/retro` | Retrospective : ce qui marche, ce qui ne marche pas, ce qui change. |
+- **Start with a dedicated folder** (your PARA vault), not your entire computer
+- **Use Plan mode** in OpenCode to review before executing
+- **Keep an eye** on what the AI does — you're the pilot
+- **Back up your vault** with git (the init script does this automatically)
 
----
+## Beyond life piloting
 
-## Le Protocole Decision
+Once you master the tool, you can build much more: websites, SaaS products, automations — things that were impossible before for non-technical people. The AI codes for you. You describe what you want, it builds it.
 
-Chaque decision prise en conversation declenche une cascade de mises a jour.
+## Full Tutorial (French)
 
-L'agent met a jour automatiquement tous les endroits impactes :
-1. Le cockpit (toujours)
-2. La weekly note (si elle existe)
-3. La daily note (si elle existe)
-4. Le contexte de la casquette concernee
-5. Le fichier intent.md du projet concerne
-6. Le Garden (si nouveau concept ou insight)
+For a complete step-by-step guide with philosophy, system explanation, and installation walkthrough:
 
-Rien ne se perd. Chaque decision se propage.
+→ **[charlyaubert.com/nila](https://charlyaubert.com/nila/)**
 
----
+## Inspiration
 
-## Rituels
+This system was born from piloting [LAOM](https://laom.fr) — a 21-hectare ecolieu in Aveyron, France, with the world's largest load-bearing straw building under construction (850m²).
 
-### Chaque matin
-Lance `/daily`. Definis ton focus du jour (un seul). Regarde les taches en retard.
+Architecture inspired by [Eliott Meunier](https://eliottmeunier.com/)'s Atomic Timing and Atomic Knowledge formations. What was added: AI as a piloting partner.
 
-### Chaque soir
-Cree la daily note du lendemain. Note ce qui s'est passe aujourd'hui.
+→ [Full story on laom.fr](https://laom.fr/blog/piloter-sa-vie-avec-une-ia/)
 
-### Chaque dimanche
-Lance `/weekly`. Fais le bilan. Mets a jour tes elans. Definis le focus de la semaine.
+## Go deeper
 
-### Quand tu te disperses
-Lance `/challenge`. L'agent relit tes propres mots et te demande si tes actions sont coherentes avec tes intentions.
-
-### Quand c'est le bordel dans ta tete
-Lance `/decharge` en vocal. Parle pendant 5 minutes sans t'arreter. L'agent transforme le torrent en structure.
-
----
-
-## Philosophie
-
-- **L'humain pilote, l'IA structure** — l'agent ne decide rien. Il fait emerger l'ordre et la clarte. Mais c'est toi qui choisis la direction, qui valides, qui construis. C'est un usage de l'IA au service du plein potentiel humain.
-- **Le vocal accelere la clarte** — parler a voix haute a ton agent fait emerger des idees que l'ecriture ne libere pas. L'IA prend le flou et te renvoie de la structure. C'est de la maïeutique augmentee.
-- **Un systeme externe libere le cerveau** — le cerveau est fait pour avoir des idees, pas pour les stocker. Externalise l'inventaire, il se met a creer.
-- **Les elans, pas les objectifs** — les objectifs cassent quand la realite change. Les elans s'adaptent. Pilote par ce qui te tire, pas par ce qu'il faut.
-- **Le sequencage vaut plus que la productivite** — faire les bonnes choses dans le bon ordre. "Les 4 priorites, c'est zero priorite."
-- **L'ordre est la condition de la liberte** — sans systeme, la liberte devient du chaos. Avec un systeme, la liberte devient de la creation.
-
----
-
-## Aller plus loin
-
-Ce repo est gratuit et open source. Si tu veux construire ce systeme en immersion sur 3 jours, avec un accompagnement personnalise :
-
-**[Clarte](https://laom.fr/clarte/)** — un weekend immersif a LAOM (Aveyron) pour creer ton systeme de vie : Vision, PARA, Claude Code.
-
-On ne se contente pas de creer des dossiers. On fait emerger ta carte interieure — tes valeurs, tes elans, tes phases, ta roue de vie. Et on configure un agent IA qui te connait et qui sait te challenger. En vocal, en collectif, dans un lieu magnifique.
-
-- 3 jours / 2 nuits
-- 12 places par session
-- Prochaines sessions : 17-19 avril et 25-27 avril 2026
-
----
+**[Clarté](https://laom.fr/clarte/)** — A 3-day immersive workshop at LAOM (Aveyron, France) to build your life system in person: vision, PARA, AI copilot. 12 spots per session.
 
 ## License
 
-MIT — fais-en ce que tu veux.
+MIT — do what you want with it.
 
 ---
 
-*Cree par [Charly Aubert](https://laom.fr). Systeme construit avec Claude Code (Anthropic). L'humain pilote, l'IA structure.*
+*Created by [Charly Aubert](https://charlyaubert.com). Built with Claude Code (Anthropic) and OpenCode. You pilot, AI structures.*
